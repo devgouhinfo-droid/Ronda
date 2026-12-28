@@ -117,10 +117,9 @@ footer{margin-top:56px;font-size:15px;color:#cfe5d8}footer b{letter-spacing:.06e
  <p class="msg" role="alert"></p>
  <p class="note">نستعمل بريدك لإخبارك بصدور اللعبة فقط، ولا نعطيه لأي طرف للإعلانات. يصلنا عبر خدمة Web3Forms.</p>
 </form></template>
-<script src="config.js"></script>
 <script>
 (function(){
- var KEY=(window.RONDA_KEY||'').trim(),SAVE='ronda_pre',slots=document.querySelectorAll('.slot'),saved='';
+ var KEY='32acad5a-90aa-4c26-87cc-801eb02aa705',SAVE='ronda_pre',slots=document.querySelectorAll('.slot'),saved='';
  try{saved=localStorage.getItem(SAVE)||''}catch(e){}
  function done(mail,focus){slots.forEach(function(s,i){
   s.innerHTML='<div class="done" role="status" tabindex="-1"><b>تم تسجيلك!</b><p>سنراسلك يوم صدور اللعبة على <bdi dir="ltr"></bdi></p><button class="go" type="button">أرسل الصفحة إلى أصدقائك</button></div>';
